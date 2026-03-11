@@ -1,0 +1,1 @@
+.emptyBox{text-align:center;margin-top:40rpx}.emptyBox .tips{color:#aaa;font-size:26rpx}.emptyBox image{width:414rpx;height:336rpx}.active{background:var(--view-minorColorT);border:1rpx solid var(--view-theme);color:var(--view-theme)}.text-primary-con{color:var(--view-theme)}.tab_item ~ .tab_item{margin-left:16rpx}

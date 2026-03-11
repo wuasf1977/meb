@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "售后退款",
+  "navigationBarBackgroundColor": "#F5F5F5",
+  "usingComponents": {
+    "home": "/components/home/index",
+    "empty-page": "/components/emptyPage"
+  }
+}

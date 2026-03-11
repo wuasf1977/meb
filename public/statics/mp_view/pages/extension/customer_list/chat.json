@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "对话详情",
+  "navigationStyle": "custom",
+  "disableScroll": true,
+  "usingComponents": {
+    "loading": "/components/Loading/index",
+    "tui-drawer": "/components/tui-drawer/tui-drawer"
+  }
+}

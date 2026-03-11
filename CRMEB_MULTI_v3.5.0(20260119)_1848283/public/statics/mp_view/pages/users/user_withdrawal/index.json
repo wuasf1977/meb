@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "提现记录",
+  "navigationBarTextStyle": "black",
+  "navigationBarBackgroundColor": "#FFFFFF",
+  "usingComponents": {
+    "empty-page": "/components/emptyPage",
+    "home": "/components/home/index",
+    "time-slot": "/components/timeSlot/index"
+  }
+}

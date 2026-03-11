@@ -1,0 +1,1 @@
+.footer.data-v-1178077a{width:710rpx;color:#fff;position:fixed;left:50%;margin-left:-355rpx;bottom:20rpx;bottom:calc(20rpx + constant(safe-area-inset-bottom));bottom:calc(20rpx + env(safe-area-inset-bottom));z-index:20}.heights.data-v-1178077a{height:calc(130rpx + constant(safe-area-inset-bottom));height:calc(130rpx + env(safe-area-inset-bottom))}

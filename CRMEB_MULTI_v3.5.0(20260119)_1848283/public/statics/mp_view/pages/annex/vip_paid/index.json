@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "SVIP会员",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "recommend": "/components/recommend/index",
+    "home": "/components/home/index",
+    "nav-bar": "/components/NavBar"
+  }
+}

@@ -1,0 +1,10 @@
+(global["webpackJsonp"]=global["webpackJsonp"]||[]).push([["components/WaterfallsFlow/WaterfallsFlowItem"],{"0b68":function(e,t,n){"use strict";var a=n("4b7a"),o=n.n(a);o.a},"166d":function(e,t,n){"use strict";n.r(t);var a=n("588f"),o=n.n(a);for(var i in a)["default"].indexOf(i)<0&&function(e){n.d(t,e,(function(){return a[e]}))}(i);t["default"]=o.a},"4b7a":function(e,t,n){},"588f":function(e,t,n){"use strict";Object.defineProperty(t,"__esModule",{value:!0}),t.default=void 0;n("8f59");var a=n("bad7"),o={components:{easyLoadimage:function(){n.e("components/easy-loadimage/easy-loadimage").then(function(){return resolve(n("a9c6"))}.bind(null,n)).catch(n.oe)}},props:{item:{type:Object,require:!0},type:{type:Number,default:0},recommend:{type:Boolean,default:!1},goDetail:{type:String,default:""}},data:function(){return{domain:a.HTTP_REQUEST_URL}},methods:{addCartChange:function(){this.$eventHub.$emit("onCartAddChange",this.item)}}};t.default=o},7705:function(e,t,n){"use strict";n.r(t);var a=n("9381"),o=n("166d");for(var i in o)["default"].indexOf(i)<0&&function(e){n.d(t,e,(function(){return o[e]}))}(i);n("0b68");var r=n("828b"),u=Object(r["a"])(o["default"],a["b"],a["c"],!1,null,"c5476c36",null,!1,a["a"],void 0);t["default"]=u.exports},9381:function(e,t,n){"use strict";n.d(t,"b",(function(){return o})),n.d(t,"c",(function(){return i})),n.d(t,"a",(function(){return a}));var a={easyLoadimage:function(){return n.e("components/easy-loadimage/easy-loadimage").then(n.bind(null,"a9c6"))}},o=function(){var e=this.$createElement,t=(this._self._c,this.item.store_label.length),n=Number(this.item.vip_price);this.$mp.data=Object.assign({},{$root:{g0:t,m0:n}})},i=[]}}]);
+;(global["webpackJsonp"] = global["webpackJsonp"] || []).push([
+    'components/WaterfallsFlow/WaterfallsFlowItem-create-component',
+    {
+        'components/WaterfallsFlow/WaterfallsFlowItem-create-component':(function(module, exports, __webpack_require__){
+            __webpack_require__('df3c')['createComponent'](__webpack_require__("7705"))
+        })
+    },
+    [['components/WaterfallsFlow/WaterfallsFlowItem-create-component']]
+]);

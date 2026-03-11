@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "拼团",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "easy-loadimage": "/components/easy-loadimage/easy-loadimage",
+    "count-down": "/components/countDown/index",
+    "product-window": "/components/productWindow/index",
+    "home": "/components/home/index",
+    "cus-preview-img": "/components/cusPreviewImg/index"
+  }
+}

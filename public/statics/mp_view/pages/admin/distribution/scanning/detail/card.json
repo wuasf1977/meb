@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "卡项核销",
+  "usingComponents": {
+    "write-off-switching": "/pages/admin/components/writeOffSwitching/index",
+    "tui-modal": "/components/tui-modal/index"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "门店列表",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "nav-bar": "/components/NavBar",
+    "empty-page": "/components/emptyPage",
+    "area-window": "/components/areaWindow/index",
+    "page-footer": "/components/pageFooter/index"
+  }
+}

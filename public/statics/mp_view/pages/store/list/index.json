@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "门店列表",
+  "navigationStyle": "custom",
+  "navigationBarTextStyle": "white",
+  "usingComponents": {
+    "area-window": "/components/areaWindow/index",
+    "empty-page": "/components/emptyPage"
+  }
+}

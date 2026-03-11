@@ -1,0 +1,10 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "区域统计",
+  "usingComponents": {
+    "uni-datetime-picker": "/uni_modules/uni-datetime-picker/components/uni-datetime-picker/uni-datetime-picker",
+    "store-list": "/pages/admin/components/storeList/index",
+    "qiun-data-charts": "/pages/admin/components/qiun-data-charts/components/qiun-data-charts/qiun-data-charts",
+    "nav-bar": "/components/NavBar"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "swiper-video": "/pages/discover/components/discoverVideo/index"
+  }
+}

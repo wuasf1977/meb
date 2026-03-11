@@ -1,0 +1,15 @@
+{
+  "component": true,
+  "usingComponents": {
+    "waterfalls-flow": "/components/WaterfallsFlow/WaterfallsFlow",
+    "uni-badge": "/uni_modules/uni-badge/components/uni-badge/uni-badge",
+    "filter-popup": "/pages/store/components/filterPopup/index",
+    "kefu": "/pages/store/components/kefu/index",
+    "product-window": "/components/productWindow/index",
+    "empty-page": "/components/emptyPage",
+    "home-list": "/components/homeList/index",
+    "cart-list": "/components/cartList/index",
+    "tui-drawer": "/components/tui-drawer/tui-drawer",
+    "coupon-list-window": "/components/couponListWindow/index"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "领券中心",
+  "navigationStyle": "custom",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "empty-page": "/components/emptyPage",
+    "home": "/components/home/index"
+  }
+}

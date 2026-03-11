@@ -1,0 +1,8 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "nav-bar": "/components/NavBar",
+    "tui-collapse": "/pages/store/components/thorui/tui-collapse",
+    "tui-list-cell": "/pages/store/components/thorui/tui-list-cell"
+  }
+}

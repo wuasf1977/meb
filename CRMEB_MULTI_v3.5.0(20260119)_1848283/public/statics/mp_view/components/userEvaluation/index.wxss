@@ -1,0 +1,1 @@
+.scrll-box{display:flex;flex-wrap:nowrap;width:-webkit-max-content;width:max-content}.scrpll-l{position:relative}.scrpll-line{position:absolute;background-color:var(--view-theme);left:0;top:0}.text-primary-con{color:var(--view-theme)}

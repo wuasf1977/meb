@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "订单核销",
+  "usingComponents": {
+    "home": "/pages/admin/components/home/index"
+  }
+}

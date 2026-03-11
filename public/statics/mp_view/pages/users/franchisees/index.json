@@ -1,0 +1,13 @@
+{
+  "navigationBarTitleText": "",
+  "navigationStyle": "custom",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "jyf-parser": "/components/jyf-parser/jyf-parser",
+    "verify": "/pages/users/components/verify/verify",
+    "tui-modal": "/components/tui-modal/index",
+    "parser": "/components/jyf-parser/jyf-parser",
+    "area-window": "/components/areaWindow/index",
+    "home": "/components/home/index"
+  }
+}

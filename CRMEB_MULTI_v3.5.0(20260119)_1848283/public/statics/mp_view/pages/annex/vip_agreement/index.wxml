@@ -1,0 +1,1 @@
+<view class="content data-v-ed4aafd8"><jyf-parser vue-id="ed23d842-1" html="{{content}}" tag-style="{{tagStyle}}" data-ref="article" class="data-v-ed4aafd8 vue-ref" bind:__l="__l"></jyf-parser></view>

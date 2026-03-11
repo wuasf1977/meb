@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "usingComponents": {
+    "template1": "/pages/user/components/storeMenus/template1",
+    "template2": "/pages/user/components/storeMenus/template2",
+    "template3": "/pages/user/components/storeMenus/template3"
+  }
+}

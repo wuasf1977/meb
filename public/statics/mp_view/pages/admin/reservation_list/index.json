@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "预约列表",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "easy-loadimage": "/components/easy-loadimage/easy-loadimage",
+    "loading": "/components/Loading/index",
+    "home": "/components/home/index",
+    "empty-page": "/components/emptyPage"
+  }
+}
