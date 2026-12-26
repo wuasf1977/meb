@@ -1,7 +1,0 @@
-{
-  "navigationBarTitleText": "会员权益",
-  "navigationStyle": "custom",
-  "usingComponents": {
-    "nav-bar": "/components/NavBar"
-  }
-}

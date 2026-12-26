@@ -1,9 +1,0 @@
-{
-  "component": true,
-  "usingComponents": {
-    "easy-loadimage": "/components/easy-loadimage/easy-loadimage",
-    "uni-badge": "/uni_modules/uni-badge/components/uni-badge/uni-badge",
-    "product-window": "/components/productWindow/index",
-    "empty-page": "/components/emptyPage"
-  }
-}

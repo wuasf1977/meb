@@ -1,8 +1,0 @@
-{
-  "navigationStyle": "custom",
-  "usingComponents": {
-    "easy-loadimage": "/components/easy-loadimage/easy-loadimage",
-    "empty-page": "/components/emptyPage",
-    "home": "/components/home/index"
-  }
-}

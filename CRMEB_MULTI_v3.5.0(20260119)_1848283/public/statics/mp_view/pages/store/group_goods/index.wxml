@@ -1,1 +1,0 @@
-<view class="data-v-767a35c8"><group-goods-list vue-id="2335f878-1" goodsList="{{goodsList}}" class="data-v-767a35c8" bind:__l="__l"></group-goods-list><home vue-id="2335f878-2" isHide="{{homeHide}}" class="data-v-767a35c8" bind:__l="__l"></home></view>

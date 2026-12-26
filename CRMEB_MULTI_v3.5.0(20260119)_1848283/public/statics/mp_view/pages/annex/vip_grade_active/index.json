@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "会员卡激活",
-  "navigationStyle": "custom",
-  "usingComponents": {
-    "nav-bar": "/components/NavBar",
-    "area-window": "/components/areaWindow/index"
-  }
-}

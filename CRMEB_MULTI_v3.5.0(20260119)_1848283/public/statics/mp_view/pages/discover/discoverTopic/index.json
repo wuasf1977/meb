@@ -1,8 +1,0 @@
-{
-  "navigationBarBackgroundColor": "#FFFFFF",
-  "navigationBarTitleText": "话题列表",
-  "usingComponents": {
-    "empty-page": "/components/emptyPage",
-    "waterfalls-flow": "/pages/discover/components/discoverWaterfall/WaterfallsFlow"
-  }
-}

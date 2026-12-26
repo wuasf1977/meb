@@ -1,7 +1,0 @@
-{
-  "navigationBarTitleText": "修改库存",
-  "navigationBarBackgroundColor": "#F5F5F5",
-  "usingComponents": {
-    "edit-stock": "/pages/admin/goods/components/editStock/index"
-  }
-}

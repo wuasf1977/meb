@@ -1,8 +1,0 @@
-{
-  "navigationBarBackgroundColor": "#FFFFFF",
-  "navigationBarTitleText": "内容详情",
-  "usingComponents": {
-    "empty-page": "/components/emptyPage",
-    "tui-modal": "/components/tui-modal/index"
-  }
-}

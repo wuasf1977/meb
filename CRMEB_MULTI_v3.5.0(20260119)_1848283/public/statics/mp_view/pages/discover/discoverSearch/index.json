@@ -1,8 +1,0 @@
-{
-  "navigationBarBackgroundColor": "#FFFFFF",
-  "navigationBarTitleText": "搜索结果",
-  "usingComponents": {
-    "waterfalls-flow": "/pages/discover/components/discoverWaterfall/WaterfallsFlow",
-    "empty-page": "/components/emptyPage"
-  }
-}

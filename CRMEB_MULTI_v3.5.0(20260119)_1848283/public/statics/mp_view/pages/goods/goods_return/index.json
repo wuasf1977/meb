@@ -1,6 +1,0 @@
-{
-  "navigationBarTitleText": "申请退货",
-  "usingComponents": {
-    "refund-popup": "/pages/goods/components/refundPopup/index"
-  }
-}

@@ -1,9 +1,0 @@
-{
-  "component": true,
-  "usingComponents": {
-    "empty-page": "/components/emptyPage",
-    "reply-list": "/pages/discover/components/discoverVideo/replyList",
-    "tui-modal": "/components/tui-modal/index",
-    "base-text-more": "/pages/discover/components/BaseTextMore"
-  }
-}

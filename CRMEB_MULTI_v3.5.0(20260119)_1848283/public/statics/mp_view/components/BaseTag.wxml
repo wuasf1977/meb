@@ -1,1 +1,0 @@
-<block wx:if="{{!imgSrc}}"><view class="{{['base-tag',(size=='middle')?'middle':'']}}" style="{{$root.s0}}">{{text}}</view></block><block wx:else><view class="{{['img-tag',(size=='middle')?'middle-img-tag':'']}}"><image class="w-full h-full" src="{{imgSrc}}" mode="heightFix"></image></view></block>

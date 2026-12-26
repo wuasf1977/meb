@@ -1,7 +1,0 @@
-{
-  "navigationBarTitleText": "预约完成",
-  "navigationStyle": "custom",
-  "usingComponents": {
-    "recommend": "/components/recommend/index"
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "navigationBarBackgroundColor": "#F5F5F5",
-  "navigationBarTitleText": "次卡核销",
-  "usingComponents": {
-    "tui-modal": "/components/tui-modal/index"
-  }
-}

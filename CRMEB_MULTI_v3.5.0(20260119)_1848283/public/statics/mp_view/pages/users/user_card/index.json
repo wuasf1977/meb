@@ -1,6 +1,0 @@
-{
-  "navigationBarTitleText": "卡项信息",
-  "usingComponents": {
-    "verify-modal": "/pages/users/components/verifyModal/index"
-  }
-}

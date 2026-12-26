@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "拼单详情",
-  "navigationBarBackgroundColor": "#F5F5F5",
-  "usingComponents": {
-    "group-goods-list": "/pages/store/components/groupGoodsList/index",
-    "home": "/components/home/index"
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "积分详情",
-  "navigationStyle": "custom",
-  "usingComponents": {
-    "empty-page": "/components/emptyPage",
-    "home": "/components/home/index"
-  }
-}

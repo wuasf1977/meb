@@ -1,8 +1,0 @@
-{
-  "component": true,
-  "usingComponents": {
-    "tui-drawer": "/pages/store/components/thorui/tui-drawer",
-    "tui-collapse": "/pages/store/components/thorui/tui-collapse",
-    "tui-list-cell": "/pages/store/components/thorui/tui-list-cell"
-  }
-}

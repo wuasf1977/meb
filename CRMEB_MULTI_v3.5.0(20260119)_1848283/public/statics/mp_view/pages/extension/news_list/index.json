@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "新闻",
-  "usingComponents": {
-    "easy-loadimage": "/components/easy-loadimage/easy-loadimage",
-    "empty-page": "/components/emptyPage",
-    "home": "/components/home/index"
-  }
-}

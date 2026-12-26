@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "联系客服",
-  "navigationStyle": "custom",
-  "navigationBarTextStyle": "white",
-  "usingComponents": {
-    "nav-bar": "/components/NavBar"
-  }
-}

@@ -1,6 +1,0 @@
-{
-  "component": true,
-  "usingComponents": {
-    "waterfalls-flow-item": "/pages/discover/components/discoverWaterfall/WaterfallsFlowItem"
-  }
-}

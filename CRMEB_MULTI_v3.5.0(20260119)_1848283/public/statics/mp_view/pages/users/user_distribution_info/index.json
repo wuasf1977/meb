@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "分销说明",
-  "navigationBarTextStyle": "black",
-  "navigationBarBackgroundColor": "#FFFFFF",
-  "usingComponents": {
-    "jyf-parser": "/components/jyf-parser/jyf-parser"
-  }
-}

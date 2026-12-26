@@ -1,9 +1,0 @@
-{
-  "navigationBarTitleText": "扫码点单",
-  "navigationStyle": "custom",
-  "navigationBarTextStyle": "white",
-  "usingComponents": {
-    "store-cate1": "/pages/store/table_code/cart",
-    "tui-modal": "/components/tui-modal/index"
-  }
-}
