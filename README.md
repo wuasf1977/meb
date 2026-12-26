@@ -1,4 +1,4 @@
-CRMEB 多门店 TP6+Swoole4
+
 ===============
 
 > 运行环境要求PHP7.4，其他版本暂不推荐。不支持windows环境运行
@@ -316,34 +316,3 @@ http://域名/admin
 php think swoole
 ```
 
-## 文档
-
-[使用手册](https://doc.crmeb.com/)
-||
-[TP6开发手册](https://www.kancloud.cn/manual/thinkphp6_0/content)
-||
-[Swoole开发手册](https://wiki.swoole.com/#/)
-
-## 参与开发
-
-请参阅 [CRMEB](https://github.com/crmeb/CRMEB)
-
-## 版权信息
-
-
-本项目包含的第三方源码和二进制文件之版权信息另行标注。
-
-版权所有Copyright © 2017-2022 by [CRMEB](http://www.crmeb.com)
-
-All rights reserved。
-
-CRMEB® 商标和著作权所有者为西安众邦网络科技有限公司。
-
-###开发团队：
-
-##### 技术：等风来、最后一片叶、吴汐、旺仔、小小、娜娜、归来仍是少年
-##### 产品：木子刀客
-##### 设计：xy-yyds
-##### 测试：夏天、绵绵羊、。ws
-
-注：排名不分前后
